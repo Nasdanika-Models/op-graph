@@ -1,5 +1,7 @@
 # Nasdanika OpGraph 
 
+**Superceded by [Nasdanika SDK Runtime OpGraph](https://roadmap.sdk.nasdanika.org/#opgraph-superseded)**
+
 **Deterministic Graph Orchestration & Auditable Agentic AI**
 
 *Nasdanika OpGraph brings the mental model of LangGraph into the deterministic, strongly-typed world of Model-Driven Engineering.*
